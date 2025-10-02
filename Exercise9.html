@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Exercise 9</title>
+</head>
+<body>
+
+    <input type="number" id="numberInput" placeholder="Enter a number" />
+
+    <button onclick="enter()">Enter</button>
+
+    <h2><div id="output"></div></h2>
+
+    <script>
+        /*
+        *
+        *Submitted by: Kavya Goyal
+        * Student Number: 239648660
+        *
+        */
+        function enter() {
+
+            let input = document.getElementById("numberInput").value;
+            document.getElementById("output").textContent = `Your input number is ${input}`;
+        }
+    </script>
+
+</body>
+</html>

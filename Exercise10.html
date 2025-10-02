@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Exercise 10</title>
+</head>
+<body>
+
+    <h2>This is a square function:</h2>
+
+    <input type="number" id="numberInput" placeholder="Enter a number">
+    <button onclick="squareNumber()">Enter</button>
+
+    <h2><div id="output"></div></h2>
+
+    <script>
+        /*
+        *
+        *Submitted by: Kavya Goyal
+        * Student Number: 239648660
+        *
+        */
+    function createSquarer() {
+            return function(num) {
+                return num * num;
+            }
+        }
+        const squarer = createSquarer();
+
+        function squareNumber() {
+            let num = document.getElementById("numberInput").value;
+            if (num !== "" && !isNaN(num)) {
+                let squared = squarer(Number(num)); // use the closure
+                document.getElementById("output").textContent = `Square of ${num} is ${squared}`;
+            } else {
+                document.getElementById("output").textContent = "Please enter a valid number.";
+            }
+        }
+    </script>
+
+</body>
+</html>
